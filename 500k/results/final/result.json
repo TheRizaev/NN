@@ -1,0 +1,61 @@
+{
+  "name": "p500k_sep_ens_warm67",
+  "config": {
+    "recipe": {
+      "optimizer": "SGD",
+      "momentum": 0.9,
+      "nesterov": true,
+      "wd": 0.0005,
+      "aug": "strong",
+      "mixup_alpha": 0.4,
+      "teacher": "ensemble8",
+      "temperature": 2.0,
+      "kd_share": 0.9
+    },
+    "seed": 42,
+    "split_seed": 42,
+    "model": "SepNet(91,3)",
+    "budget": 500000,
+    "epochs": 200,
+    "batch": 128,
+    "lr": 0.05,
+    "warmup": 1,
+    "amp": true,
+    "mode": "p500k_sep_ens_warm67",
+    "teacher_sha256": {
+      "p1m_mixup/seed42": "34dcb87f8afe519a13d19a478a2a36682d326f89aec18201757348015fb531c2",
+      "p1m_cutmix/seed42": "d9fc0f4b4bb85eeadd3c66cbfa47e7c11204860062f392dd57931b946b76daa8",
+      "p1m_e200/seed42": "a04e7d2bfdfcae3f41cfe9d47f3994e2e6a57772ca3e59e32681fec9f56aa5a5",
+      "p1m_e100/seed42": "d20c08d96f010e0dddbb8eefef1ab383288e6e54ed5f20a3dd01a9728abd512e",
+      "p500k_kd/seed42": "48cc8ef0cba992723f86ee0a03f1e7861f53a9123990cfa601bbabd64d02ff5a",
+      "p500k_e400/seed42": "e710e66d795c3fc3f29aca391be872e261fa1c4ea03fd95bd92e9302f0e1c603",
+      "final_p500k_mixup/seed42": "b3615322a0201ab5e9c2dae8dffdddbf2dc7fa486135e9616dbe32930ccd107e",
+      "final_p500k_mixup/seed43": "7b917052e7cb32bdd51e39a197045a2f18d94e75cfa9b2327145a9286b10fd0f"
+    }
+  },
+  "seed": 42,
+  "budget": 500000,
+  "params": 499872,
+  "best_epoch": 190,
+  "val_single": 78.68,
+  "val_reloaded": 78.68,
+  "val_top5_reloaded": 95.2,
+  "test_single": 77.43,
+  "origin": {
+    "file": "results\\p500k_sep_ens_interrupted\\seed42\\best.pt",
+    "sha256": "57d37440eb8c5c8239dbd153ee946dc78b87fe32c6d2f7625a5235e35827f3fd",
+    "epoch": 67,
+    "recorded_val": 73.14,
+    "reloaded_val": 73.14,
+    "reset": [
+      "optimizer",
+      "scaler",
+      "rng"
+    ],
+    "schedule": "original cosine, next step 67*352"
+  },
+  "test_top5": 94.94,
+  "val_fp32": 78.68,
+  "checkpoint_sha256": "1a434a01d9c0c6534ef2a03037fe7d71ec9ffb7cc610d84dd1f016261271c0b7",
+  "source": "experiments/big/protected/p500k_sep_7868_s42_e190"
+}
