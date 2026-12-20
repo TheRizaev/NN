@@ -1,0 +1,49 @@
+{
+  "name": "p1k_v2_dual_e100_s44",
+  "budget": 1000,
+  "seed": 44,
+  "params": 1000,
+  "config": {
+    "arch": "v2_dual",
+    "budget": 1000,
+    "epochs": 100,
+    "seed": 44,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      8,
+      8,
+      8
+    ],
+    "spec": {
+      "kind": "dual",
+      "widths": [
+        8,
+        8,
+        8
+      ],
+      "depths": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "best_epoch": 58,
+  "val_single": 18.96,
+  "val_reloaded": 18.96,
+  "val_top5": 47.42,
+  "test_single": null,
+  "minutes": 6.902550000000001
+}

@@ -1,0 +1,17 @@
+{
+ "seed": 42,
+ "params": 992,
+ "train_images": 50000,
+ "ce_test": 19.14,
+ "test_single": 21.87,
+ "test_top5": 48.23,
+ "test_45k_same_seed": 21.0,
+ "delta_vs_45k": 0.87,
+ "sha256": "3cd520a132f10b7622181e9093a99c444451aa330a7b7a58981cfffcbd64f59f",
+ "views": 1,
+ "tta": false,
+ "ensemble": false,
+ "precision": "float32",
+ "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+ "timestamp": "2026-12-17T09:30:58+05:00"
+}

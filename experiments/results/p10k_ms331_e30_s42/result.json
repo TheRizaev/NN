@@ -1,0 +1,36 @@
+{
+  "name": "p10k_ms331_e30_s42",
+  "budget": 10000,
+  "seed": 42,
+  "params": 9952,
+  "config": {
+    "arch": "ms331",
+    "budget": 10000,
+    "epochs": 30,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.005,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      17,
+      28,
+      54
+    ]
+  },
+  "best_epoch": 29,
+  "val_single": 41.04,
+  "val_reloaded": 41.04,
+  "val_top5": 72.8,
+  "test_single": null,
+  "minutes": 7.478316666666666
+}

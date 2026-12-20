@@ -1,0 +1,50 @@
+{
+  "name": "p1k_v2_code_e300_s43",
+  "budget": 1000,
+  "seed": 43,
+  "params": 996,
+  "config": {
+    "arch": "v2_code",
+    "budget": 1000,
+    "epochs": 300,
+    "seed": 43,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      8,
+      8,
+      8
+    ],
+    "spec": {
+      "kind": "code",
+      "widths": [
+        8,
+        8,
+        8
+      ],
+      "depths": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "best_epoch": 231,
+  "val_single": 19.96,
+  "val_reloaded": 19.96,
+  "val_top5": 49.7,
+  "test_single": null,
+  "minutes": 9.89603333333333,
+  "sha256": "907e0ae446af724e6d74ee570c292e39434b80221a40feb6a508b5c5a6b7e84a"
+}

@@ -1,0 +1,49 @@
+{
+  "name": "p1k_v2_echo_e45_s42",
+  "budget": 1000,
+  "seed": 42,
+  "params": 1000,
+  "config": {
+    "arch": "v2_echo",
+    "budget": 1000,
+    "epochs": 45,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      8,
+      8,
+      8
+    ],
+    "spec": {
+      "kind": "echo",
+      "widths": [
+        8,
+        8,
+        8
+      ],
+      "depths": [
+        1,
+        2,
+        1
+      ]
+    }
+  },
+  "best_epoch": 44,
+  "val_single": 16.5,
+  "val_reloaded": 16.5,
+  "val_top5": 45.02,
+  "test_single": null,
+  "minutes": 1.4612166666666668
+}

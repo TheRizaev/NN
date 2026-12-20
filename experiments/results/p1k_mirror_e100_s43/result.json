@@ -1,0 +1,32 @@
+{
+  "name": "p1k_mirror_e100_s43",
+  "budget": 1000,
+  "seed": 43,
+  "params": 960,
+  "config": {
+    "arch": "mirror",
+    "budget": 1000,
+    "epochs": 100,
+    "seed": 43,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": null
+  },
+  "best_epoch": 95,
+  "val_single": 17.7,
+  "val_reloaded": 17.7,
+  "val_top5": 45.86,
+  "test_single": null,
+  "minutes": 3.198183333333333
+}

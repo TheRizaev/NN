@@ -1,0 +1,32 @@
+{
+  "name": "p100k_sep_e400_s42_views_kd_a70_t2",
+  "budget": 100000,
+  "seed": 42,
+  "params": 97410,
+  "config": {
+    "arch": "sep",
+    "budget": 100000,
+    "epochs": 400,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 128,
+    "lr": 0.05,
+    "amp": true,
+    "optimizer": "SGD Nesterov",
+    "wd": 0.0005,
+    "warmup": 1,
+    "alpha": 0.7,
+    "temperature": 2.0,
+    "method": "kd",
+    "cache": "099c40e5501d9a65848a29f515c09d1cfe78a279f26a703c261ab967698006a0",
+    "teacher": "dinov2_vitl14",
+    "augmentation": "cached32",
+    "widths": null
+  },
+  "best_epoch": 379,
+  "val_single": 69.94,
+  "val_reloaded": 69.94,
+  "val_top5": 91.26,
+  "test_single": null,
+  "minutes": 192.71681666666683
+}

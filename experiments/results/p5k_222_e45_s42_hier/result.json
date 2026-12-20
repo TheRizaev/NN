@@ -1,0 +1,38 @@
+{
+  "name": "p5k_222_e45_s42_hier",
+  "budget": 5000,
+  "seed": 42,
+  "params": 4937,
+  "config": {
+    "arch": "222",
+    "budget": 5000,
+    "epochs": 45,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.005,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "hier",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      10,
+      13,
+      30
+    ],
+    "coarse": 0.85,
+    "within": 1.15
+  },
+  "best_epoch": 44,
+  "val_single": 35.5,
+  "val_reloaded": 35.5,
+  "val_top5": 68.06,
+  "test_single": null,
+  "minutes": 4.144583333333332
+}

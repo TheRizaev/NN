@@ -1,0 +1,44 @@
+{
+  "name": "p1k_ex_head_e200_s44_from300_gce05",
+  "params": 992,
+  "train_params": 3552,
+  "config": {
+    "arch": "ex_head",
+    "expanded": {
+      "codes": [
+        "class_weights",
+        16
+      ],
+      "groups": [
+        "group_weights",
+        48
+      ]
+    },
+    "final_params": 992,
+    "train_params": 3552,
+    "epochs": 200,
+    "seed": 44,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "method": "axial_gce",
+    "augmentation": "weak"
+  },
+  "best_epoch": 200,
+  "val_single": 22.24,
+  "val_folded": 22.24,
+  "max_logit_gap": 0.0,
+  "control": "p1k_axial_e200_s44_from300_gce05",
+  "control_val": 22.38,
+  "delta_pp": -0.14,
+  "test_single": null,
+  "origin": {
+    "file": "experiments\\sunday\\results\\p1k_ex_head_e300_s44\\best.pt",
+    "epoch": 284,
+    "val_single": 19.9
+  },
+  "minutes": 6.6,
+  "sha256": "12769f7e91f63527d09579547e81b8a6a43383ef3821ff5cec32e69565aafc20"
+}

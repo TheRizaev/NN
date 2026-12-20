@@ -1,0 +1,36 @@
+{
+  "name": "p10k_441_e30_s42",
+  "budget": 10000,
+  "seed": 42,
+  "params": 9989,
+  "config": {
+    "arch": "441",
+    "budget": 10000,
+    "epochs": 30,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.005,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      17,
+      23,
+      51
+    ]
+  },
+  "best_epoch": 30,
+  "val_single": 40.28,
+  "val_reloaded": 40.28,
+  "val_top5": 72.46,
+  "test_single": null,
+  "minutes": 8.78678333333333
+}

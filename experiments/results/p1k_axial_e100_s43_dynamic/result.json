@@ -1,0 +1,33 @@
+{
+  "name": "p1k_axial_e100_s43_dynamic",
+  "budget": 1000,
+  "seed": 43,
+  "params": 992,
+  "config": {
+    "arch": "axial",
+    "budget": 1000,
+    "epochs": 100,
+    "seed": 43,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "dynamic",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": null,
+    "q_schedule": "CE through 10%, cosine ramp to q=0.65 at 80%, then constant"
+  },
+  "best_epoch": 96,
+  "val_single": 19.92,
+  "val_reloaded": 19.92,
+  "val_top5": 46.24,
+  "test_single": null,
+  "minutes": 3.208283333333333
+}

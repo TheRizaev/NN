@@ -1,0 +1,49 @@
+{
+  "name": "p1k_v2_split_e45_s42",
+  "budget": 1000,
+  "seed": 42,
+  "params": 992,
+  "config": {
+    "arch": "v2_split",
+    "budget": 1000,
+    "epochs": 45,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      8,
+      8,
+      8
+    ],
+    "spec": {
+      "kind": "split",
+      "widths": [
+        8,
+        8,
+        8
+      ],
+      "depths": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "best_epoch": 37,
+  "val_single": 16.26,
+  "val_reloaded": 16.26,
+  "val_top5": 43.94,
+  "test_single": null,
+  "minutes": 1.60865
+}

@@ -1,0 +1,49 @@
+{
+  "name": "p1k_v2_code_e100_s42",
+  "budget": 1000,
+  "seed": 42,
+  "params": 996,
+  "config": {
+    "arch": "v2_code",
+    "budget": 1000,
+    "epochs": 100,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      8,
+      8,
+      8
+    ],
+    "spec": {
+      "kind": "code",
+      "widths": [
+        8,
+        8,
+        8
+      ],
+      "depths": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "best_epoch": 83,
+  "val_single": 19.78,
+  "val_reloaded": 19.78,
+  "val_top5": 47.62,
+  "test_single": null,
+  "minutes": 3.2233833333333335
+}

@@ -1,0 +1,55 @@
+{
+  "name": "p1k_a3_wave_10_3_3_35_11_3_leaky_base_couple_e100_s42",
+  "budget": 1000,
+  "seed": 42,
+  "params": 998,
+  "config": {
+    "arch": "a3_wave_10_3_3_35_11_3_leaky_base_couple",
+    "budget": 1000,
+    "epochs": 100,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      10,
+      10,
+      10
+    ],
+    "spec": [
+      "wave",
+      10,
+      3,
+      3,
+      3,
+      5,
+      11,
+      3,
+      "leaky",
+      "base",
+      "couple"
+    ],
+    "depths": [
+      1,
+      1,
+      1
+    ]
+  },
+  "best_epoch": 73,
+  "val_single": 18.44,
+  "val_reloaded": 18.44,
+  "val_top5": 47.88,
+  "test_single": null,
+  "minutes": 4.118950000000001,
+  "sha256": "719cf51786d4bdea9e006b774bed9390db6433b90fd4b5525aca08a9f87382e6"
+}

@@ -1,0 +1,64 @@
+{
+  "name": "p10k_v2_axis_16x25x48_222_base_avg_e600_s43_g05e150",
+  "budget": 10000,
+  "seed": 43,
+  "params": 9981,
+  "config": {
+    "arch": "v2_axis_16x25x48_222_base_avg",
+    "budget": 10000,
+    "epochs": 150,
+    "seed": 43,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.005,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "final05",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      16,
+      25,
+      48
+    ],
+    "spec": {
+      "kind": "axis",
+      "widths": [
+        16,
+        25,
+        48
+      ],
+      "depths": [
+        2,
+        2,
+        2
+      ],
+      "nonlinear": false,
+      "pool": "avg"
+    },
+    "q": 0.5,
+    "source_sha256": "3998cab9a6b44a764420d7f97afb765ec952868b891cecdca7ebd99815d52ea0",
+    "parent": "p10k_v2_axis_16x25x48_222_base_avg_e600_s43"
+  },
+  "best_epoch": 147,
+  "val_single": 52.6,
+  "val_reloaded": 52.6,
+  "val_top5": 80.38,
+  "test_single": null,
+  "minutes": 30.939166666666672,
+  "origin": {
+    "file": "experiments/sunday/results/p10k_v2_axis_16x25x48_222_base_avg_e600_s43/best.pt",
+    "sha256": "3998cab9a6b44a764420d7f97afb765ec952868b891cecdca7ebd99815d52ea0",
+    "epoch": 556,
+    "seed": 43,
+    "val_single": 52.08,
+    "val_top5": 81.12
+  },
+  "gain_pp": 0.52,
+  "sha256": "1bdd2842d0ec2d439d9a7c7789e6ad8d3843ffd09cd668f84f3b81d7777e7c24"
+}

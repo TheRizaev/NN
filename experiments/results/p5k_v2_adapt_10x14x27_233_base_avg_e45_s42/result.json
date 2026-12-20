@@ -1,0 +1,51 @@
+{
+  "name": "p5k_v2_adapt_10x14x27_233_base_avg_e45_s42",
+  "budget": 5000,
+  "seed": 42,
+  "params": 4940,
+  "config": {
+    "arch": "v2_adapt_10x14x27_233_base_avg",
+    "budget": 5000,
+    "epochs": 45,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.005,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      10,
+      14,
+      27
+    ],
+    "spec": {
+      "kind": "adapt",
+      "widths": [
+        10,
+        14,
+        27
+      ],
+      "depths": [
+        2,
+        3,
+        3
+      ],
+      "nonlinear": false,
+      "pool": "avg"
+    }
+  },
+  "best_epoch": 45,
+  "val_single": 33.96,
+  "val_reloaded": 33.96,
+  "val_top5": 67.4,
+  "test_single": null,
+  "minutes": 4.6631
+}

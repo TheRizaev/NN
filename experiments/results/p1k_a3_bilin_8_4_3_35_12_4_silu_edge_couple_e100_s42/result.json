@@ -1,0 +1,55 @@
+{
+  "name": "p1k_a3_bilin_8_4_3_35_12_4_silu_edge_couple_e100_s42",
+  "budget": 1000,
+  "seed": 42,
+  "params": 970,
+  "config": {
+    "arch": "a3_bilin_8_4_3_35_12_4_silu_edge_couple",
+    "budget": 1000,
+    "epochs": 100,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      8,
+      8,
+      8
+    ],
+    "spec": [
+      "bilin",
+      8,
+      4,
+      3,
+      3,
+      5,
+      12,
+      4,
+      "silu",
+      "edge",
+      "couple"
+    ],
+    "depths": [
+      1,
+      2,
+      1
+    ]
+  },
+  "best_epoch": 89,
+  "val_single": 15.94,
+  "val_reloaded": 15.94,
+  "val_top5": 42.74,
+  "test_single": null,
+  "minutes": 4.369483333333333,
+  "sha256": "1ffecbcf644fbceacb1d48b098bd25919b2b85d7a9c59da5dfd58ac44dd86a9c"
+}

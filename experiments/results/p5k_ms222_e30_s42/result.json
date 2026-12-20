@@ -1,0 +1,36 @@
+{
+  "name": "p5k_ms222_e30_s42",
+  "budget": 5000,
+  "seed": 42,
+  "params": 4943,
+  "config": {
+    "arch": "ms222",
+    "budget": 5000,
+    "epochs": 30,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.005,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      10,
+      13,
+      30
+    ]
+  },
+  "best_epoch": 30,
+  "val_single": 34.1,
+  "val_reloaded": 34.1,
+  "val_top5": 67.44,
+  "test_single": null,
+  "minutes": 2.886716666666667
+}

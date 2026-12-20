@@ -1,0 +1,43 @@
+{
+  "name": "p1k_axial_e200_s42_from300_dynamic",
+  "budget": 1000,
+  "seed": 42,
+  "params": 992,
+  "config": {
+    "arch": "axial",
+    "budget": 1000,
+    "epochs": 200,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "axial_tune_dyn",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": null,
+    "q_schedule": "CE through 10%, cosine ramp to q=0.65 at 80%, then constant",
+    "source_sha256": "3719ff384d95d3e6abb48b4d6eb6cc3d8993ed9f2865bcd3d23e51b177898d30"
+  },
+  "best_epoch": 174,
+  "val_single": 20.76,
+  "val_reloaded": 20.76,
+  "val_top5": 47.06,
+  "test_single": null,
+  "minutes": 6.65695,
+  "origin": {
+    "file": "experiments/sunday/results/p1k_axial_e300_s42/best.pt",
+    "sha256": "3719ff384d95d3e6abb48b4d6eb6cc3d8993ed9f2865bcd3d23e51b177898d30",
+    "epoch": 262,
+    "seed": 42,
+    "val_single": 19.96,
+    "val_top5": 47.8
+  },
+  "gain_pp": 0.8
+}

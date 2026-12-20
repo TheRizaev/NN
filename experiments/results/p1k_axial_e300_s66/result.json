@@ -1,0 +1,33 @@
+{
+  "name": "p1k_axial_e300_s66",
+  "budget": 1000,
+  "seed": 66,
+  "params": 992,
+  "config": {
+    "arch": "axial",
+    "budget": 1000,
+    "epochs": 300,
+    "seed": 66,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": null
+  },
+  "best_epoch": 223,
+  "val_single": 19.64,
+  "val_reloaded": 19.64,
+  "val_top5": 47.64,
+  "test_single": null,
+  "minutes": 9.51116666666666,
+  "sha256": "6c2efa38ea8aa92493e10f42ed49315141c9ef23ce3e95bf03ce4242e0c415e6"
+}

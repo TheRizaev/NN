@@ -1,0 +1,36 @@
+{
+  "name": "p10k_inverted_e30_s42",
+  "budget": 10000,
+  "seed": 42,
+  "params": 10000,
+  "config": {
+    "arch": "inverted",
+    "budget": 10000,
+    "epochs": 30,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.005,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      8,
+      14,
+      21
+    ]
+  },
+  "best_epoch": 30,
+  "val_single": 41.44,
+  "val_reloaded": 41.44,
+  "val_top5": 74.48,
+  "test_single": null,
+  "minutes": 5.899783333333333
+}

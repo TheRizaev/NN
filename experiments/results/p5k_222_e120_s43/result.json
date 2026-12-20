@@ -1,0 +1,36 @@
+{
+  "name": "p5k_222_e120_s43",
+  "budget": 5000,
+  "seed": 43,
+  "params": 4937,
+  "config": {
+    "arch": "222",
+    "budget": 5000,
+    "epochs": 120,
+    "seed": 43,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.005,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      10,
+      13,
+      30
+    ]
+  },
+  "best_epoch": 113,
+  "val_single": 38.12,
+  "val_reloaded": 38.12,
+  "val_top5": 71.22,
+  "test_single": null,
+  "minutes": 10.8296
+}

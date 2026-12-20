@@ -1,0 +1,43 @@
+{
+  "name": "p1k_axial_e200_s45_from300_gce05",
+  "budget": 1000,
+  "seed": 45,
+  "params": 992,
+  "config": {
+    "arch": "axial",
+    "budget": 1000,
+    "epochs": 200,
+    "seed": 45,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "axial_gce",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": null,
+    "source_sha256": "005264c6fc218e5908db8b38de3d64893b57da0e438ac2a1cd62c3f438bc1486",
+    "q": 0.5
+  },
+  "best_epoch": 162,
+  "val_single": 22.14,
+  "val_reloaded": 22.14,
+  "val_top5": 49.76,
+  "test_single": null,
+  "minutes": 7.429716666666663,
+  "origin": {
+    "file": "experiments/sunday/results/p1k_axial_e300_s45/best.pt",
+    "sha256": "005264c6fc218e5908db8b38de3d64893b57da0e438ac2a1cd62c3f438bc1486",
+    "epoch": 292,
+    "seed": 45,
+    "val_single": 20.18,
+    "val_top5": 49.32
+  },
+  "gain_pp": 1.96
+}

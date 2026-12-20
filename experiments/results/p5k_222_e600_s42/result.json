@@ -1,0 +1,36 @@
+{
+  "name": "p5k_222_e600_s42",
+  "budget": 5000,
+  "seed": 42,
+  "params": 4937,
+  "config": {
+    "arch": "222",
+    "budget": 5000,
+    "epochs": 600,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.005,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      10,
+      13,
+      30
+    ]
+  },
+  "best_epoch": 460,
+  "val_single": 42.32,
+  "val_reloaded": 42.32,
+  "val_top5": 73.62,
+  "test_single": null,
+  "minutes": 54.40214999999998
+}

@@ -1,0 +1,32 @@
+{
+  "name": "p1k_contrast_e30_s43",
+  "budget": 1000,
+  "seed": 43,
+  "params": 992,
+  "config": {
+    "arch": "contrast",
+    "budget": 1000,
+    "epochs": 30,
+    "seed": 43,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": null
+  },
+  "best_epoch": 24,
+  "val_single": 15.36,
+  "val_reloaded": 15.36,
+  "val_top5": 39.74,
+  "test_single": null,
+  "minutes": 1.0862
+}

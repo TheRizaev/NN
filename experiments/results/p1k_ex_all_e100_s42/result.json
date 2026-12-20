@@ -1,0 +1,56 @@
+{
+  "name": "p1k_ex_all_e100_s42",
+  "params": 992,
+  "train_params": 5048,
+  "config": {
+    "arch": "ex_all",
+    "expanded": {
+      "color": [
+        "stem.0.weight",
+        16
+      ],
+      "mix0": [
+        "mixes.0.weight",
+        32
+      ],
+      "mix1": [
+        "mixes.1.weight",
+        32
+      ],
+      "mix2": [
+        "mixes.2.weight",
+        32
+      ],
+      "codes": [
+        "class_weights",
+        16
+      ],
+      "groups": [
+        "group_weights",
+        48
+      ]
+    },
+    "final_params": 992,
+    "train_params": 5048,
+    "epochs": 100,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "method": "kd",
+    "augmentation": "weak"
+  },
+  "best_epoch": 97,
+  "val_single": 18.88,
+  "val_folded": 18.88,
+  "max_logit_gap": 0.0,
+  "control": "p1k_axial_e100_s42",
+  "control_val": 19.32,
+  "delta_pp": -0.44,
+  "test_single": null,
+  "origin": null,
+  "minutes": 8.0,
+  "sha256": "eaa6cf4e807325a61191924a26a67b1a647fc7a06c5ce5a630fc2d46832e7735"
+}

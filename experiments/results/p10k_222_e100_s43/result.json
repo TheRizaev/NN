@@ -1,0 +1,36 @@
+{
+  "name": "p10k_222_e100_s43",
+  "budget": 10000,
+  "seed": 43,
+  "params": 9988,
+  "config": {
+    "arch": "222",
+    "budget": 10000,
+    "epochs": 100,
+    "seed": 43,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.005,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      16,
+      24,
+      48
+    ]
+  },
+  "best_epoch": 98,
+  "val_single": 48.42,
+  "val_reloaded": 48.42,
+  "val_top5": 79.66,
+  "test_single": null,
+  "minutes": 15.982283333333331
+}

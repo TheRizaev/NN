@@ -1,0 +1,33 @@
+{
+  "name": "p1k_nca_r1_e600_s42",
+  "budget": 1000,
+  "seed": 42,
+  "params": 992,
+  "config": {
+    "arch": "nca_r1",
+    "budget": 1000,
+    "epochs": 600,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": null
+  },
+  "best_epoch": 497,
+  "val_single": 20.26,
+  "val_reloaded": 20.26,
+  "val_top5": 49.34,
+  "test_single": null,
+  "minutes": 42.20065000000001,
+  "sha256": "0a837d664dcaac76644a5ccbe0e71d0780c77e131dd5a7ba70bb06ff28ce88c6"
+}

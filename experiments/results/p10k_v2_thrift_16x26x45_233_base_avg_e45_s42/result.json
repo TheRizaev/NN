@@ -1,0 +1,51 @@
+{
+  "name": "p10k_v2_thrift_16x26x45_233_base_avg_e45_s42",
+  "budget": 10000,
+  "seed": 42,
+  "params": 9990,
+  "config": {
+    "arch": "v2_thrift_16x26x45_233_base_avg",
+    "budget": 10000,
+    "epochs": 45,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.005,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      16,
+      26,
+      45
+    ],
+    "spec": {
+      "kind": "thrift",
+      "widths": [
+        16,
+        26,
+        45
+      ],
+      "depths": [
+        2,
+        3,
+        3
+      ],
+      "nonlinear": false,
+      "pool": "avg"
+    }
+  },
+  "best_epoch": 45,
+  "val_single": 43.46,
+  "val_reloaded": 43.46,
+  "val_top5": 75.56,
+  "test_single": null,
+  "minutes": 8.079666666666665
+}

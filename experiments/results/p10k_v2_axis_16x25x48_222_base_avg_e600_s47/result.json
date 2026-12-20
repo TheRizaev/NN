@@ -1,0 +1,52 @@
+{
+  "name": "p10k_v2_axis_16x25x48_222_base_avg_e600_s47",
+  "budget": 10000,
+  "seed": 47,
+  "params": 9981,
+  "config": {
+    "arch": "v2_axis_16x25x48_222_base_avg",
+    "budget": 10000,
+    "epochs": 600,
+    "seed": 47,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.005,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      16,
+      25,
+      48
+    ],
+    "spec": {
+      "kind": "axis",
+      "widths": [
+        16,
+        25,
+        48
+      ],
+      "depths": [
+        2,
+        2,
+        2
+      ],
+      "nonlinear": false,
+      "pool": "avg"
+    }
+  },
+  "best_epoch": 500,
+  "val_single": 51.92,
+  "val_reloaded": 51.92,
+  "val_top5": 80.98,
+  "test_single": null,
+  "minutes": 122.35096666666702,
+  "sha256": "d4e6fe4742b1390c67efd28cf91f555c7175caa703baa85bd81b0d3c7456dde1"
+}

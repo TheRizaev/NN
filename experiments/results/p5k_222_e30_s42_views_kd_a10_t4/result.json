@@ -1,0 +1,36 @@
+{
+  "name": "p5k_222_e30_s42_views_kd_a10_t4",
+  "budget": 5000,
+  "seed": 42,
+  "params": 4937,
+  "config": {
+    "arch": "222",
+    "budget": 5000,
+    "epochs": 30,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.005,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.1,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": "099c40e5501d9a65848a29f515c09d1cfe78a279f26a703c261ab967698006a0",
+    "teacher": "dinov2_vitl14",
+    "augmentation": "cached32",
+    "widths": [
+      10,
+      13,
+      30
+    ]
+  },
+  "best_epoch": 26,
+  "val_single": 33.78,
+  "val_reloaded": 33.78,
+  "val_top5": 66.76,
+  "test_single": null,
+  "minutes": 2.750983333333333
+}

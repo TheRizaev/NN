@@ -1,0 +1,51 @@
+{
+  "name": "p5k_v2_hybrid_10x14x30_222_base_rms_e120_s42",
+  "budget": 5000,
+  "seed": 42,
+  "params": 4976,
+  "config": {
+    "arch": "v2_hybrid_10x14x30_222_base_rms",
+    "budget": 5000,
+    "epochs": 120,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.005,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      10,
+      14,
+      30
+    ],
+    "spec": {
+      "kind": "hybrid",
+      "widths": [
+        10,
+        14,
+        30
+      ],
+      "depths": [
+        2,
+        2,
+        2
+      ],
+      "nonlinear": false,
+      "pool": "rms"
+    }
+  },
+  "best_epoch": 119,
+  "val_single": 40.52,
+  "val_reloaded": 40.52,
+  "val_top5": 73.9,
+  "test_single": null,
+  "minutes": 11.207266666666666
+}

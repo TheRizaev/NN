@@ -1,0 +1,55 @@
+{
+  "name": "p1k_a3_pair_16_5_1_35_20_3_prelu_energy_cos_e100_s42",
+  "budget": 1000,
+  "seed": 42,
+  "params": 999,
+  "config": {
+    "arch": "a3_pair_16_5_1_35_20_3_prelu_energy_cos",
+    "budget": 1000,
+    "epochs": 100,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      16,
+      16,
+      16
+    ],
+    "spec": [
+      "pair",
+      16,
+      5,
+      1,
+      3,
+      5,
+      20,
+      3,
+      "prelu",
+      "energy",
+      "cos"
+    ],
+    "depths": [
+      1,
+      2,
+      2
+    ]
+  },
+  "best_epoch": 88,
+  "val_single": 17.34,
+  "val_reloaded": 17.34,
+  "val_top5": 45.92,
+  "test_single": null,
+  "minutes": 5.398166666666668,
+  "sha256": "0c7c3d53db7011f551c1f06f8161549f82713b86ea576fe8c21544e9877f5973"
+}

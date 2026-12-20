@@ -1,0 +1,39 @@
+{
+  "name": "p5k_222_e120_s42_weak_kd10k_a50_t2",
+  "budget": 5000,
+  "seed": 42,
+  "params": 4937,
+  "config": {
+    "arch": "222",
+    "budget": 5000,
+    "epochs": 120,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.005,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.5,
+    "temperature": 2.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": "experiments/p10k/results/f3_48_e900/seed42/best.pt",
+    "augmentation": "weak",
+    "widths": [
+      10,
+      13,
+      30
+    ],
+    "mixup_beta": null,
+    "teacher_sha256": "e73face69d688864fd4805ea74187d2922bb871192bf18268ceff0217c0691b1",
+    "teacher_amp": false
+  },
+  "best_epoch": 116,
+  "val_single": 40.58,
+  "val_reloaded": 40.58,
+  "val_top5": 72.94,
+  "test_single": null,
+  "minutes": 12.196866666666674
+}

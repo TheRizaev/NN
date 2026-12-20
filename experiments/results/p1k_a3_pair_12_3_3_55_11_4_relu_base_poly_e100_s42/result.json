@@ -1,0 +1,54 @@
+{
+  "name": "p1k_a3_pair_12_3_3_55_11_4_relu_base_poly_e100_s42",
+  "budget": 1000,
+  "seed": 42,
+  "params": 982,
+  "config": {
+    "arch": "a3_pair_12_3_3_55_11_4_relu_base_poly",
+    "budget": 1000,
+    "epochs": 100,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      12,
+      12,
+      12
+    ],
+    "spec": [
+      "pair",
+      12,
+      3,
+      3,
+      5,
+      5,
+      11,
+      4,
+      "relu",
+      "base",
+      "poly"
+    ],
+    "depths": [
+      1,
+      1,
+      1
+    ]
+  },
+  "best_epoch": 92,
+  "val_single": 17.5,
+  "val_reloaded": 17.5,
+  "val_top5": 45.66,
+  "test_single": null,
+  "minutes": 14.13761666666667
+}

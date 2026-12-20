@@ -1,0 +1,43 @@
+{
+  "name": "p1k_mirror_e200_s43_from300_gce05",
+  "budget": 1000,
+  "seed": 43,
+  "params": 960,
+  "config": {
+    "arch": "mirror",
+    "budget": 1000,
+    "epochs": 200,
+    "seed": 43,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "axial_gce",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": null,
+    "source_sha256": "2be73ec4d9fcaff98b5704522364b5383838e964a0c7f741f25de84bf8cc762c",
+    "q": 0.5
+  },
+  "best_epoch": 137,
+  "val_single": 19.9,
+  "val_reloaded": 19.9,
+  "val_top5": 46.92,
+  "test_single": null,
+  "minutes": 6.418166666666674,
+  "origin": {
+    "file": "experiments/sunday/results/p1k_mirror_e300_s43/best.pt",
+    "sha256": "2be73ec4d9fcaff98b5704522364b5383838e964a0c7f741f25de84bf8cc762c",
+    "epoch": 213,
+    "seed": 43,
+    "val_single": 18.42,
+    "val_top5": 46.78
+  },
+  "gain_pp": 1.48
+}

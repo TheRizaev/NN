@@ -1,0 +1,32 @@
+{
+  "name": "p50k_sep_e120_s43_views_kd_a70_t2",
+  "budget": 50000,
+  "seed": 43,
+  "params": 49950,
+  "config": {
+    "arch": "sep",
+    "budget": 50000,
+    "epochs": 120,
+    "seed": 43,
+    "split_seed": 42,
+    "batch": 128,
+    "lr": 0.05,
+    "amp": true,
+    "optimizer": "SGD Nesterov",
+    "wd": 0.0005,
+    "warmup": 1,
+    "alpha": 0.7,
+    "temperature": 2.0,
+    "method": "kd",
+    "cache": "099c40e5501d9a65848a29f515c09d1cfe78a279f26a703c261ab967698006a0",
+    "teacher": "dinov2_vitl14",
+    "augmentation": "cached32",
+    "widths": null
+  },
+  "best_epoch": 111,
+  "val_single": 65.74,
+  "val_reloaded": 65.74,
+  "val_top5": 89.74,
+  "test_single": null,
+  "minutes": 35.75953333333333
+}

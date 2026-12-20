@@ -1,0 +1,32 @@
+{
+  "name": "p1k_fx8_e100_s42",
+  "params": 592,
+  "config": {
+    "arch": "fx8",
+    "spec": {
+      "c": 8,
+      "per_block": false,
+      "shared_stem": false
+    },
+    "params": 592,
+    "epochs": 100,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "method": "kd",
+    "augmentation": "weak",
+    "fixed_codes": "randn(100,f/3), seed 0, x0.4, buffer"
+  },
+  "best_epoch": 60,
+  "val_single": 10.98,
+  "control": "p1k_axial_e100_s42",
+  "control_val": 19.32,
+  "delta_pp": -8.34,
+  "test_single": null,
+  "origin": null,
+  "minutes": 3.6,
+  "sha256": "eb3dd544af91af322e7c1a31c089401818345c49233275e106e7d2e7c73f595b"
+}

@@ -1,0 +1,54 @@
+{
+  "name": "p1k_a3_axis_8_4_3_53_12_4_bn_grid_poly_e100_s42",
+  "budget": 1000,
+  "seed": 42,
+  "params": 970,
+  "config": {
+    "arch": "a3_axis_8_4_3_53_12_4_bn_grid_poly",
+    "budget": 1000,
+    "epochs": 100,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      8,
+      8,
+      8
+    ],
+    "spec": [
+      "axis",
+      8,
+      4,
+      3,
+      5,
+      3,
+      12,
+      4,
+      "bn",
+      "grid",
+      "poly"
+    ],
+    "depths": [
+      1,
+      2,
+      1
+    ]
+  },
+  "best_epoch": 63,
+  "val_single": 15.46,
+  "val_reloaded": 15.46,
+  "val_top5": 41.94,
+  "test_single": null,
+  "minutes": 4.074483333333335
+}

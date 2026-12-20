@@ -1,0 +1,55 @@
+{
+  "name": "p1k_a3_axis_10_3_3_35_11_3_prelu_base_couple_e100_s43",
+  "budget": 1000,
+  "seed": 43,
+  "params": 998,
+  "config": {
+    "arch": "a3_axis_10_3_3_35_11_3_prelu_base_couple",
+    "budget": 1000,
+    "epochs": 100,
+    "seed": 43,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      10,
+      10,
+      10
+    ],
+    "spec": [
+      "axis",
+      10,
+      3,
+      3,
+      3,
+      5,
+      11,
+      3,
+      "prelu",
+      "base",
+      "couple"
+    ],
+    "depths": [
+      1,
+      1,
+      1
+    ]
+  },
+  "best_epoch": 73,
+  "val_single": 18.22,
+  "val_reloaded": 18.22,
+  "val_top5": 47.38,
+  "test_single": null,
+  "minutes": 3.6552166666666674,
+  "sha256": "ad288f44462fecf3e5b81331002896005d89263c367d2c4db4f3e7aec267fec8"
+}

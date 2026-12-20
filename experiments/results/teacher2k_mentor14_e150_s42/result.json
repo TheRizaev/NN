@@ -1,0 +1,51 @@
+{
+  "name": "teacher2k_mentor14_e150_s42",
+  "budget": 2000,
+  "seed": 42,
+  "params": 1982,
+  "config": {
+    "arch": "mentor14",
+    "budget": 2000,
+    "epochs": 150,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.005,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      14,
+      14,
+      14
+    ],
+    "role": "training_only_teacher",
+    "spec": [
+      "axis",
+      14,
+      3,
+      3,
+      5,
+      5,
+      21,
+      7,
+      "relu",
+      "base",
+      "poly"
+    ]
+  },
+  "best_epoch": 131,
+  "val_single": 29.74,
+  "val_reloaded": 29.74,
+  "val_top5": 61.5,
+  "test_single": null,
+  "minutes": 5.143116666666667,
+  "sha256": "3230872c57049768c8dc796f9a36a66547f4993d476235fe6e58723887f97b20"
+}

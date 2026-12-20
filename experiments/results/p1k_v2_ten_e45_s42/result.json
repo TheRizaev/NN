@@ -1,0 +1,49 @@
+{
+  "name": "p1k_v2_ten_e45_s42",
+  "budget": 1000,
+  "seed": 42,
+  "params": 998,
+  "config": {
+    "arch": "v2_ten",
+    "budget": 1000,
+    "epochs": 45,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      10,
+      10,
+      10
+    ],
+    "spec": {
+      "kind": "ten",
+      "widths": [
+        10,
+        10,
+        10
+      ],
+      "depths": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "best_epoch": 36,
+  "val_single": 17.34,
+  "val_reloaded": 17.34,
+  "val_top5": 45.2,
+  "test_single": null,
+  "minutes": 1.4230833333333333
+}

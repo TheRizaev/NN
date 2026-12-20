@@ -1,0 +1,32 @@
+{
+  "name": "p1k_fx10_e100_s42",
+  "params": 958,
+  "config": {
+    "arch": "fx10",
+    "spec": {
+      "c": 10,
+      "per_block": true,
+      "shared_stem": false
+    },
+    "params": 958,
+    "epochs": 100,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "method": "kd",
+    "augmentation": "weak",
+    "fixed_codes": "randn(100,f/3), seed 0, x0.4, buffer"
+  },
+  "best_epoch": 81,
+  "val_single": 14.06,
+  "control": "p1k_axial_e100_s42",
+  "control_val": 19.32,
+  "delta_pp": -5.26,
+  "test_single": null,
+  "origin": null,
+  "minutes": 3.2,
+  "sha256": "2577c2b475efda3e1f340a86691bf3549a2965f29099ab6d69d5e30ab4e80e9a"
+}

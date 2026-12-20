@@ -1,0 +1,32 @@
+{
+  "name": "p1k_mirror_e300_s42",
+  "budget": 1000,
+  "seed": 42,
+  "params": 960,
+  "config": {
+    "arch": "mirror",
+    "budget": 1000,
+    "epochs": 300,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": null
+  },
+  "best_epoch": 263,
+  "val_single": 18.72,
+  "val_reloaded": 18.72,
+  "val_top5": 48.36,
+  "test_single": null,
+  "minutes": 9.375750000000005
+}

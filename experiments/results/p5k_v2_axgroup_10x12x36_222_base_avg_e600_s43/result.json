@@ -1,0 +1,52 @@
+{
+  "name": "p5k_v2_axgroup_10x12x36_222_base_avg_e600_s43",
+  "budget": 5000,
+  "seed": 43,
+  "params": 4986,
+  "config": {
+    "arch": "v2_axgroup_10x12x36_222_base_avg",
+    "budget": 5000,
+    "epochs": 600,
+    "seed": 43,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.005,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      10,
+      12,
+      36
+    ],
+    "spec": {
+      "kind": "axgroup",
+      "widths": [
+        10,
+        12,
+        36
+      ],
+      "depths": [
+        2,
+        2,
+        2
+      ],
+      "nonlinear": false,
+      "pool": "avg"
+    }
+  },
+  "best_epoch": 568,
+  "val_single": 43.1,
+  "val_reloaded": 43.1,
+  "val_top5": 74.84,
+  "test_single": null,
+  "minutes": 101.92528333333335,
+  "sha256": "098d84e50988012c3a187214f08b12e80f867ce584ebb1566df2e7b06a0aaeba"
+}

@@ -1,0 +1,55 @@
+{
+  "name": "p1k_a3_axis_10_3_3_35_11_3_leaky_corr_couple_e100_s42",
+  "budget": 1000,
+  "seed": 42,
+  "params": 990,
+  "config": {
+    "arch": "a3_axis_10_3_3_35_11_3_leaky_corr_couple",
+    "budget": 1000,
+    "epochs": 100,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      10,
+      10,
+      10
+    ],
+    "spec": [
+      "axis",
+      10,
+      3,
+      3,
+      3,
+      5,
+      11,
+      3,
+      "leaky",
+      "corr",
+      "couple"
+    ],
+    "depths": [
+      1,
+      1,
+      1
+    ]
+  },
+  "best_epoch": 86,
+  "val_single": 19.08,
+  "val_reloaded": 19.08,
+  "val_top5": 48.06,
+  "test_single": null,
+  "minutes": 3.7784500000000008,
+  "sha256": "67c0ff9901f5349e208546890fdf52ea44009d0d6d415a721eb5997874271e3e"
+}

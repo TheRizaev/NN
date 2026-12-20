@@ -1,0 +1,46 @@
+{
+  "name": "p5k_222_e50_s42_from900_gce05",
+  "budget": 5000,
+  "seed": 42,
+  "params": 4937,
+  "config": {
+    "arch": "222",
+    "budget": 5000,
+    "epochs": 50,
+    "seed": 42,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.005,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "gce05",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      10,
+      13,
+      30
+    ],
+    "q": 0.5,
+    "source_sha256": "ccbd825951e6fe82b9ecd48098c480bc3888ceb67fbcec381abaf8968697cc2d"
+  },
+  "best_epoch": 44,
+  "val_single": 43.16,
+  "val_reloaded": 43.16,
+  "val_top5": 73.92,
+  "test_single": null,
+  "minutes": 4.561150000000001,
+  "origin": {
+    "file": "experiments/p5k/results/factor30_e900/seed42/best.pt",
+    "sha256": "ccbd825951e6fe82b9ecd48098c480bc3888ceb67fbcec381abaf8968697cc2d",
+    "epoch": 706,
+    "val_single": 42.6,
+    "val_top5": 74.78
+  },
+  "gain_pp": 0.56
+}

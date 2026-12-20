@@ -1,0 +1,55 @@
+{
+  "name": "p1k_a3_wave_8_3_3_55_12_4_bn_base_poly_e100_s43",
+  "budget": 1000,
+  "seed": 43,
+  "params": 1000,
+  "config": {
+    "arch": "a3_wave_8_3_3_55_12_4_bn_base_poly",
+    "budget": 1000,
+    "epochs": 100,
+    "seed": 43,
+    "split_seed": 42,
+    "batch": 256,
+    "lr": 0.003,
+    "amp": false,
+    "optimizer": "AdamW",
+    "wd": 0.001,
+    "warmup": 0,
+    "alpha": 0.0,
+    "temperature": 4.0,
+    "method": "kd",
+    "cache": null,
+    "teacher": null,
+    "augmentation": "weak",
+    "widths": [
+      8,
+      8,
+      8
+    ],
+    "spec": [
+      "wave",
+      8,
+      3,
+      3,
+      5,
+      5,
+      12,
+      4,
+      "bn",
+      "base",
+      "poly"
+    ],
+    "depths": [
+      1,
+      1,
+      1
+    ]
+  },
+  "best_epoch": 86,
+  "val_single": 17.34,
+  "val_reloaded": 17.34,
+  "val_top5": 44.38,
+  "test_single": null,
+  "minutes": 4.028900000000001,
+  "sha256": "a809d9e4acb7cbae301bb8648d98707c9da222ed41a5a793b857b0a73894f425"
+}
