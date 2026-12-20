@@ -1,0 +1,6 @@
+cifar-100-python/
+__pycache__/
+*.pyc
+core/results/
+queue_logs/
+*.lock
