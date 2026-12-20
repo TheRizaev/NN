@@ -1,0 +1,1 @@
+{"augmentation": "weak: shift<=2px per batch + flip", "ce_epochs": 600}
