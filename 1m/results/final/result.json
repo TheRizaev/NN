@@ -1,0 +1,44 @@
+{
+  "best_epoch": 196,
+  "val_top1": 78.36,
+  "val_top5": 94.5,
+  "params": 957316,
+  "config": {
+    "arch": "sep_deep",
+    "spec": {
+      "depth": 5,
+      "width": 96
+    },
+    "params": 957316,
+    "budget": 1000000,
+    "seed": 42,
+    "epochs": 200,
+    "warmup": 4,
+    "batch": 128,
+    "lr": 0.05,
+    "opt": "sgd",
+    "wd": 0.0005,
+    "method": "kl",
+    "alpha": 0.7,
+    "temperature": 4,
+    "mean": [
+      0.5070421099662781,
+      0.4866209328174591,
+      0.4412916600704193
+    ],
+    "std": [
+      0.26725828647613525,
+      0.2564357817173004,
+      0.27614626288414
+    ],
+    "teacher": "dinov2_vitl14",
+    "head_sha256": "1e5b083038fa1c661e684de73a8c53a2cb0e52295891acbb28791e14a5b72243",
+    "cache_count": 32,
+    "dataset_sha256": "735e79b04f092ca3d2e6d07f368c0a7d70d48c48d28865950cc24454cf45129b",
+    "pretrained_teacher": "Meta DINOv2 LVD-142M"
+  },
+  "minutes": 679.955143083332,
+  "epochs_done": 200,
+  "last5": 78.024,
+  "gain10": 0.14400000000000546
+}
